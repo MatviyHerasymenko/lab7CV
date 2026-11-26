@@ -1,0 +1,17 @@
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+
+models/*.onnx
+videos/*.mp4
+videos/*.avi
+output/*.mp4
+output/*.avi
+
+*.zip
